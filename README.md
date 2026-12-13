@@ -2,7 +2,7 @@
 
 ###
 
-<p align="center">Cybersecurity | Development | Research</p>
+<p align="center">Cybersecurity Enthusiast | Business Development</p>
 
 ###
 
