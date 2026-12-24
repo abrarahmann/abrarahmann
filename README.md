@@ -7,6 +7,14 @@
 ###
 
 <div align="center">
+  <a href="https://rarnode.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Rarnode-Software%20Agency-1E3A8A?style=for-the-badge" height="28" alt="Rarnode Software Agency" />
+  </a>
+</div>
+
+###
+
+<div align="center">
   <img src="https://skillicons.dev/icons?i=linux" height="40" alt="linux logo"  />
   <img src="https://skillicons.dev/icons?i=arch" height="40" alt="arch logo"  />
   <img src="https://skillicons.dev/icons?i=kali" height="40" alt="kali logo"  />
@@ -22,8 +30,6 @@
 </div>
 
 
-
-![.](https://komarev.com/ghpvc/?username=abrarahmann&style=flat)
   
 </div>
 
