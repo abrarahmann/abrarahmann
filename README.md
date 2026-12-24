@@ -1,8 +1,8 @@
-<h1 align="center">Hey there! </h1>
+<h1 align="center">Hey, I'm Abrar!</h1>
 
 ###
 
-<p align="center">Cybersecurity Enthusiast | Business Development</p>
+<p align="center">Cybersecurity Enthusiast | Business Development | Co-founder at Rarnode</p>
 
 ###
 
