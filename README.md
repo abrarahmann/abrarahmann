@@ -7,7 +7,7 @@
 ###
 
 <div align="center">
-  <a href="https://rarnode.vercel.app" target="_blank">
+  <a href="https://rarnode.vercel.app" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Rarnode-Software%20Agency-1E3A8A?style=for-the-badge" height="28" alt="Rarnode Software Agency" />
   </a>
 </div>
