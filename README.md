@@ -2,7 +2,7 @@
 
 ###
 
-<p align="center">Cybersecurity Enthusiast | Co-founder at Rarnode | Business Development </p>
+<p align="center">Cybersecurity Enthusiast | Co-founder at Rarnode</p>
 
 ###
 
